@@ -21,7 +21,7 @@ bitflags = "2.13.2"
 log = "0.4.34"
 png = "0.18.1"
 spin = "0.12.3"
-uefi-raw = "0.17.0"
+uefi-raw = "0.18.0"
 
 [workspace.dependencies.anyhow]
 version = "1.0.104"
@@ -56,7 +56,7 @@ default-features = false
 features = ["serde", "parse"]
 
 [workspace.dependencies.uefi]
-version = "0.41.0"
+version = "0.42.0"
 default-features = false
 features = ["alloc", "global_allocator", "panic_handler"]
 
