@@ -49,12 +49,12 @@ jobs:
       with:
         subject-path: target/assemble/*
 
+    # Authenticates through the workflow's OIDC token; no stored key.
     - name: 'generate cultivator token'
-      uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3.4.0
+      uses: actions/create-github-app-token@acaece7d8da19e4b5d04e168913c70a76932682e # v3.5.0
       id: generate-token
       with:
-        app-id: "${{ secrets.EDERA_CULTIVATION_APP_ID }}"
-        private-key: "${{ secrets.EDERA_CULTIVATION_APP_PRIVATE_KEY }}"
+        client-id: "${{ vars.EDERA_CULTIVATION_APP_CLIENT_ID }}"
         # Scope to what uploading assets and `gh release edit` need: write to
         # release contents.
         permission-contents: write
